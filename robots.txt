@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-0.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-10.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-11.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-12.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-13.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-14.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-15.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-16.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-17.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-18.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-19.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-1.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-20.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-2.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-3.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-4.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-5.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-6.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-7.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-8.xml
+Sitemap: http://zatonevkredit.ru/sitemap/sitemap-topics-9.xml
+

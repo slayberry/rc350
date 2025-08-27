@@ -1,0 +1,1 @@
+"use strict";function getParent(t,e){for(;t&&t.parentNode;)if((t=t.parentNode).classList&&t.classList.contains(e))return t;return!1}document.querySelector(".js-close-totoyota-banner").addEventListener("click",function(t){getParent(t.target,"totoyota-banner")&&getParent(t.target,"totoyota-banner").classList.add("hide"),t.preventDefault()});
